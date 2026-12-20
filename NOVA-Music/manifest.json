@@ -1,0 +1,27 @@
+{
+    "id": "music",
+    "name": "NOVA Music",
+    "version": "1.0.0",
+    "author": "NOVA Community",
+    "description": "Музыкальный проигрыватель SoundCloud с обложками, анимациями, перемоткой и поддержкой плейлистов.",
+    "icon": "♫",
+    "entry": "plugin.py",
+    "api_version": "1.0",
+    "dependencies": [
+        "PySide6-Addons"
+    ],
+    "permissions": [
+        "internet",
+        "audio",
+        "storage"
+    ],
+    "tags": [
+        "music",
+        "soundcloud",
+        "player",
+        "музыка"
+    ],
+    "files": {
+        "plugin.py": "945f64620c0ac166411bdd486990be390475e75de153ed48504f7b719627e63e"
+    }
+}
